@@ -5,6 +5,6 @@
 
 ## Building Windows C# Tools and Payloads from Kali Linux
 
-Building Windows C# Tools and Payloads from Kali Linux — A practical guide on cross-compiling, testing, and automating Windows C# payloads directly in Kali Linux using mono, wine, and CLI tools without Visual Studio.
+Создание инструментов и полезных нагрузок на C# для Windows в Kali Linux — практическое руководство по кросс-компиляции, тестированию и автоматизации полезных нагрузок на C# для Windows непосредственно в Kali Linux с использованием Mono, Wine и инструментов командной строки без Visual Studio.
 
-https://www.kali.org/blog/windows-csharp-payloads/
+---> https://www.kali.org/blog/windows-csharp-payloads/
