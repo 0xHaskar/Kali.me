@@ -6,6 +6,7 @@
 **Zed** — минималистичный редактор кода, созданный для скорости и совместной работы с людьми и ИИ.  
 ---> https://zed.dev/   
 ---> https://github.com/zed-industries/zed  
+---> https://www.kali.org/tools/zeditor/
 
 
 <p align="center">
