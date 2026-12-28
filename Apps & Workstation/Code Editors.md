@@ -13,8 +13,8 @@
   <img width="300" height="300" src="https://www.kali.org/tools/code-oss/images/code-oss-logo.svg">
 </p>
 
-**Code-OSS** — это чистый исходный код редактора **VS Code** с открытой лицензией (MIT), который Microsoft выкладывает на GitHub.  
----> https://www.kali.org/tools/code-oss/
+**Code-OSS** — это чистый исходный код редактора **VS Code** с открытой лицензией (MIT), который Microsoft выкладывает на GitHub.   
+---> https://www.kali.org/tools/code-oss/  
 
-* **HackTheBox VS Code Theme** — стильная темная тема в фирменных цветах платформы HackTheBox.
+* **HackTheBox VS Code Theme** — стильная темная тема в фирменных цветах платформы HackTheBox.  
   ---> https://github.com/silofy/hackthebox
